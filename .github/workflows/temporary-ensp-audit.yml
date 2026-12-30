@@ -1,6 +1,6 @@
 name: Temporary eNSP ZIP extraction
 on:
-  push:
+  workflow_dispatch:
 permissions:
   contents: read
   actions: write
