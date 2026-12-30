@@ -1,9 +1,6 @@
 name: Temporary eNSP ZIP extraction
 on:
   push:
-    paths:
-      - ".github/workflows/temporary-ens p-audit.yml"
-  workflow_dispatch:
 permissions:
   contents: read
   actions: write
